@@ -1,5 +1,5 @@
 <script setup lang="ts">
-type Variant = 'white' | 'wa'
+type Variant = 'primary' | 'wa'
 
 const props = withDefaults(
   defineProps<{
@@ -7,12 +7,12 @@ const props = withDefaults(
     variant?: Variant
     external?: boolean
   }>(),
-  { variant: 'white', external: false },
+  { variant: 'primary', external: false },
 )
 
 const variants: Record<Variant, string> = {
-  white: 'bg-white text-brand ring-2 ring-bubble shadow-md shadow-brand/10 hover:bg-butter',
-  wa: 'bg-wa text-wa-ink shadow-lg shadow-wa-ink/25 hover:brightness-95',
+  primary: 'bg-brand text-dark-ink shadow-md shadow-brand/40 hover:bg-sky hover:shadow-lg hover:shadow-brand/50',
+  wa: 'bg-wa text-dark-ink ring-2 ring-mint/60 shadow-md shadow-mint/20 hover:bg-mint/70',
 }
 
 const classes = computed(

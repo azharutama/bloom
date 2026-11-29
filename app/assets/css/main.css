@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #4575c4;
-  --color-sky: #c9e9ff;
-  --color-butter: #ffefb3;
-  --color-bubble: #a7d8f5;
-  --color-orange: #ff9a56;
-  --color-lavender: #e4dbff;
-  --color-mint: #cff3e4;
-  --color-wa: #c9f2dd;
-  --color-wa-ink: #146c43;
-  --color-soft-white: #fffdf9;
-  --color-dark-ink: #20243a;
+  --color-brand: #A8D5F2;
+  --color-brand-deep: #3E74A6;
+  --color-sky: #8FC7EA;
+  --color-butter: #FFF0B8;
+  --color-bubble: #FFD1E4;
+  --color-orange: #FFD6BB;
+  --color-lavender: #DCD3F7;
+  --color-mint: #CBEEDF;
+  --color-wa: #E4F5ED;
+  --color-soft-white: #FFFCF7;
+  --color-dark-ink: #2E3448;
+  --color-ink-soft: #5A6078;
+  --color-surface: #FFFFFF;
 
   --font-display: "Fredoka", sans-serif;
   --font-body: "Nunito", sans-serif;
@@ -36,15 +38,20 @@
   }
 
   body {
-    @apply bg-white font-body text-dark-ink antialiased;
+    @apply bg-surface font-body text-dark-ink antialiased;
   }
 
   section[id] {
     scroll-margin-top: 6rem;
   }
 
+  ::selection {
+    background: var(--color-bubble);
+    color: var(--color-dark-ink);
+  }
+
   :focus-visible {
-    @apply outline-none ring-4 ring-brand/40 ring-offset-2;
+    @apply outline-none ring-4 ring-brand/40 ring-offset-2 ring-offset-surface;
   }
 }
 

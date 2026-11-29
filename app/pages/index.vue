@@ -8,9 +8,7 @@ useSeoMeta({
 
 <template>
   <HeroSection />
-  <AboutSection />
   <CatalogSection />
-  <WhyChooseUsSection />
   <HowToOrderSection />
   <FinalCtaSection />
 </template>

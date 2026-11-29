@@ -16,7 +16,7 @@ const steps = [
   <section id="how-to-order" class="bg-soft-white py-20 lg:py-24">
     <div class="mx-auto max-w-7xl px-5 lg:px-8">
       <div class="text-center" data-reveal>
-        <span class="font-ui text-sm font-bold uppercase tracking-[0.2em] text-brand">Simple steps</span>
+        <span class="font-ui text-sm font-bold uppercase tracking-[0.2em] text-brand-deep">Simple steps</span>
         <h2 class="mt-4 font-display text-4xl font-semibold sm:text-5xl">How to Order</h2>
         <p class="mx-auto mt-4 max-w-2xl text-lg text-dark-ink/70">Four quick steps and you're on your way.</p>
       </div>

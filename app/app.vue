@@ -23,8 +23,8 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="min-h-screen bg-white">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-brand focus:px-4 focus:py-2 focus:font-ui focus:text-sm focus:font-bold focus:text-white">
+  <div class="min-h-screen bg-surface">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-brand focus:px-4 focus:py-2 focus:font-ui focus:text-sm focus:font-bold focus:text-dark-ink">
       Lewati ke konten utama
     </a>
     <AppNavbar />

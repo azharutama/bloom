@@ -8,10 +8,10 @@
           alt="Tangan memegang bouquet berisi mawar merah muda, daisy, bunga oranye, dan lavender"
           class="relative aspect-[4/3] w-full rounded-[2.5rem] border-4 border-white bg-soft-white object-cover shadow-xl shadow-brand/10"
         />
-        <div class="absolute -bottom-5 left-8 rotate-[-5deg] animate-float rounded-2xl bg-brand px-5 py-3 font-display text-base font-medium text-white shadow-lg">
-          A little joy, wrapped up ✿
+        <div class="absolute -bottom-5 left-8 rotate-[-5deg] animate-float rounded-2xl bg-brand px-5 py-3 font-display text-base font-medium text-dark-ink shadow-lg">
+          A little joy, wrapped up
         </div>
-        <span class="absolute -right-3 -top-3 animate-float text-5xl text-butter" aria-hidden="true">✦</span>
+        <DecorativeIcon name="sparkle" class="absolute -right-3 -top-3 size-6 animate-float text-butter" />
       </div>
 
       <div data-reveal>
@@ -25,17 +25,17 @@
 
         <div class="mt-9 grid gap-4 sm:grid-cols-3">
           <div class="rounded-2xl bg-soft-white p-5 shadow-sm">
-            <span class="text-2xl" aria-hidden="true">🌷</span>
+            <DecorativeIcon name="bouquet" class="text-2xl" />
             <h3 class="mt-3 font-ui font-bold">Arranged with Care</h3>
             <p class="mt-1 text-sm text-dark-ink/70">Details that make each bouquet feel personal.</p>
           </div>
           <div class="rounded-2xl bg-soft-white p-5 shadow-sm">
-            <span class="text-2xl" aria-hidden="true">🎁</span>
+            <DecorativeIcon name="gift" class="text-2xl" />
             <h3 class="mt-3 font-ui font-bold">Thoughtful Gift Ideas</h3>
             <p class="mt-1 text-sm text-dark-ink/70">For birthdays, celebrations, and everyday surprises.</p>
           </div>
           <div class="rounded-2xl bg-soft-white p-5 shadow-sm">
-            <span class="text-2xl" aria-hidden="true">💬</span>
+            <DecorativeIcon name="chat" class="text-2xl" />
             <h3 class="mt-3 font-ui font-bold">Easy WhatsApp Ordering</h3>
             <p class="mt-1 text-sm text-dark-ink/70">Pick a bouquet and chat with us in a tap.</p>
           </div>
