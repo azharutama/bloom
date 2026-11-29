@@ -1,8 +1,8 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Flower Shop | Beautiful Bouquets for Every Moment',
+  title: 'Toko Bunga | Bouquet Cantik untuk Setiap Momennya',
   description:
-    'Discover beautiful flower bouquets for birthdays, celebrations, and special moments. Explore our flower collection and order easily via WhatsApp.',
+    'Dapatkan bouquet bunga cantik untuk ulang tahun, perayaan, dan momen khusus. Jelajahi koleksi bunga kami dan pesan dengan mudah melalui WhatsApp.',
 })
 </script>
 

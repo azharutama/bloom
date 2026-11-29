@@ -16,14 +16,14 @@ const { generalUrl } = useWhatsApp()
 
         <div class="relative mx-auto max-w-2xl text-dark-ink">
           <span class="inline-flex items-center gap-2 rounded-full bg-white/50 px-4 py-2 font-ui text-xs font-bold uppercase tracking-widest">
-            Say hello
+            Sapa kami
           </span>
-          <h2 class="mt-6 font-display text-4xl font-semibold sm:text-5xl">Ready to Make Someone Smile?</h2>
-          <p class="mt-4 text-lg text-dark-ink/80">Pick your favorite flowers and let us help make the moment special.</p>
+          <h2 class="mt-6 font-display text-4xl font-semibold sm:text-5xl">Siap Membuat Seseorang Tersenyum?</h2>
+          <p class="mt-4 text-lg text-dark-ink/80">Pilih bunga favorit Anda dan biarkan kami membantu membuat momennya istimewa.</p>
           <div class="mt-8 flex justify-center">
             <BaseButton :href="generalUrl" external variant="wa" class="px-8 py-4 text-base">
               <WhatsAppIcon />
-              Chat &amp; Order on WhatsApp
+              Chat &amp; Pesan via WhatsApp
             </BaseButton>
           </div>
         </div>

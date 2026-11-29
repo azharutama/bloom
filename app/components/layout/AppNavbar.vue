@@ -6,16 +6,16 @@ const { generalUrl } = useWhatsApp()
 const menuOpen = ref(false)
 
 const links = [
-  { label: 'Home', href: '#home' },
-  { label: 'Our Flowers', href: '#flowers' },
-  { label: 'How to Order', href: '#how-to-order' },
+  { label: 'Beranda', href: '#home' },
+  { label: 'Bunga Kami', href: '#flowers' },
+  { label: 'Cara Memesan', href: '#how-to-order' },
 ]
 </script>
 
 <template>
   <header class="sticky top-0 z-50 bg-soft-white/90 backdrop-blur-md">
-    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 lg:px-8" aria-label="Main navigation">
-      <a href="#home" class="flex items-center gap-2 rounded-xl font-display text-xl font-semibold text-dark-ink" aria-label="myBloom, back to home">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 lg:px-8" aria-label="Navigasi utama">
+      <a href="#home" class="flex items-center gap-2 rounded-xl font-display text-xl font-semibold text-dark-ink" aria-label="myBloom, kembali ke beranda">
         <DecorativeIcon name="bouquet" class="grid size-9 place-items-center rounded-xl bg-brand/40 text-lg text-dark-ink" />
         <span>my<span class="text-brand-deep">Bloom</span></span>
       </a>
@@ -33,7 +33,7 @@ const links = [
 
       <BaseButton :href="generalUrl" external variant="wa" class="hidden !px-5 !py-2.5 md:inline-flex">
         <WhatsAppIcon />
-        Order via WhatsApp
+        Pesan via WhatsApp
       </BaseButton>
 
       <button
@@ -67,7 +67,7 @@ const links = [
       </div>
       <BaseButton :href="generalUrl" external variant="wa" class="mt-4 w-full">
         <WhatsAppIcon />
-        Order via WhatsApp
+        Pesan via WhatsApp
       </BaseButton>
     </div>
   </header>

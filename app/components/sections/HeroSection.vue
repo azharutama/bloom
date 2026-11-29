@@ -14,13 +14,13 @@ const { generalUrl } = useWhatsApp()
     <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-16 lg:grid-cols-2 lg:gap-10 lg:py-24">
       <div data-reveal>
         <span class="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 font-ui text-xs font-bold uppercase tracking-widest text-dark-ink shadow-sm ring-1 ring-brand/20">
-          <DecorativeIcon name="bloom" class="size-4" /> Welcome to myBloom
+          <DecorativeIcon name="bloom" class="size-4" /> Selamat datang di myBloom
         </span>
 
         <h1 class="mt-6 max-w-xl font-display text-5xl font-semibold leading-[1.05] tracking-tight text-dark-ink sm:text-6xl lg:text-7xl">
-          Flowers That Make Your Day
+          Bunga yang Membuat Hari Anda
           <span class="relative inline-block text-brand-deep">
-            Bloom!
+            Bersemi!
             <svg viewBox="0 0 220 16" class="absolute -bottom-2 left-0 w-full text-butter" fill="none" aria-hidden="true">
               <path d="M4 12C60 2 150 2 216 10" stroke="currentColor" stroke-width="7" stroke-linecap="round" />
             </svg>
@@ -28,20 +28,20 @@ const { generalUrl } = useWhatsApp()
         </h1>
 
         <p class="mt-8 max-w-lg text-lg leading-relaxed text-ink-soft">
-          Every petal tells a story. Find the perfect bouquet to make someone's day extra special.
+          Setiap kelopak punya cerita. Temukan bouquet yang tepat untuk membuat hari seseorang lebih istimewa.
         </p>
 
         <div class="mt-9 flex flex-wrap gap-3">
-          <BaseButton href="#flowers">Explore Our Flowers <DecorativeIcon name="arrow" class="size-4" /></BaseButton>
+          <BaseButton href="#flowers">Jelajahi Bunga Kami <DecorativeIcon name="arrow" class="size-4" /></BaseButton>
           <BaseButton :href="generalUrl" external variant="wa">
             <WhatsAppIcon />
-            Order via WhatsApp
+            Pesan via WhatsApp
           </BaseButton>
         </div>
 
         <div class="mt-10 flex items-center gap-3 font-ui text-sm text-ink-soft">
           <span class="grid size-10 place-items-center rounded-full bg-mint/70 text-dark-ink"><DecorativeIcon name="tulip" class="size-5" /></span>
-          <span>Little bouquets, big smiles.</span>
+          <span>Bouquet kecil, senyum besar.</span>
         </div>
       </div>
 
@@ -55,13 +55,12 @@ const { generalUrl } = useWhatsApp()
         />
 
         <div class="absolute -left-6 top-8 rotate-[-9deg] animate-float rounded-2xl bg-butter px-4 py-2 font-display text-sm font-semibold text-dark-ink shadow-md sm:-left-10">
-          Made with Love <DecorativeIcon name="bloom" class="inline size-4" />
+          Dibuat dengan Cinta <DecorativeIcon name="bloom" class="inline size-4" />
         </div>
         <DecorativeIcon name="sparkle" class="absolute -right-4 top-12 size-9 animate-float text-brand-deep sm:-right-8" />
         <DecorativeIcon name="bloom" class="absolute bottom-12 -left-5 size-9 rotate-12 text-orange" />
-        <span class="absolute -bottom-6 right-16 rotate-6 rounded-xl bg-surface px-3 py-2 font-ui text-xs font-bold text-dark-ink shadow-md ring-1 ring-brand/15">bloom · smile · repeat</span>
+        <span class="absolute -bottom-6 right-16 rotate-6 rounded-xl bg-surface px-3 py-2 font-ui text-xs font-bold text-dark-ink shadow-md ring-1 ring-brand/15">bersemi · senyum · ulangi</span>
       </div>
     </div>
   </section>
 </template>
-

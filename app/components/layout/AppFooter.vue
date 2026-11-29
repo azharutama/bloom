@@ -5,9 +5,9 @@ const { generalUrl } = useWhatsApp()
 const year = new Date().getFullYear()
 
 const links = [
-  { label: 'Home', href: '#home' },
-  { label: 'Our Flowers', href: '#flowers' },
-  { label: 'How to Order', href: '#how-to-order' },
+  { label: 'Beranda', href: '#home' },
+  { label: 'Bunga Kami', href: '#flowers' },
+  { label: 'Cara Memesan', href: '#how-to-order' },
 ]
 </script>
 
@@ -20,12 +20,12 @@ const links = [
           <span>my<span class="text-brand-deep">Bloom</span></span>
         </a>
         <p class="mt-4 max-w-sm text-sm leading-relaxed text-ink-soft">
-          Colorful bouquets for birthdays, celebrations, and the little moments in between.
+          Bouquet warna-warni untuk ulang tahun, perayaan, dan momen-momen kecil di antaranya.
         </p>
       </div>
 
       <div>
-        <h3 class="font-ui text-sm font-bold uppercase tracking-wider text-dark-ink">Explore</h3>
+        <h3 class="font-ui text-sm font-bold uppercase tracking-wider text-dark-ink">Jelajahi</h3>
         <ul class="mt-4 flex flex-col gap-2.5">
           <li v-for="link in links" :key="link.href">
             <a :href="link.href" class="rounded-lg text-sm font-medium text-ink-soft transition hover:text-dark-ink">{{ link.label }}</a>
@@ -34,7 +34,7 @@ const links = [
       </div>
 
       <div>
-        <h3 class="font-ui text-sm font-bold uppercase tracking-wider text-dark-ink">Contact</h3>
+        <h3 class="font-ui text-sm font-bold uppercase tracking-wider text-dark-ink">Kontak</h3>
         <ul class="mt-4 flex flex-col gap-3">
           <li>
             <a
@@ -49,7 +49,7 @@ const links = [
           </li>
           <li>
             <a :href="generalUrl" target="_blank" rel="noopener noreferrer" class="rounded-lg text-sm font-medium text-brand-deep transition hover:text-dark-ink">
-              Chat on WhatsApp
+              Chat di WhatsApp
             </a>
           </li>
         </ul>
@@ -57,7 +57,7 @@ const links = [
     </div>
 
     <div class="border-t border-brand/15 py-6 text-center">
-      <p class="font-ui text-xs text-ink-soft">© {{ year }} myBloom. All rights reserved.</p>
+      <p class="font-ui text-xs text-ink-soft">© {{ year }} myBloom. Seluruh hak cipta dilindungi.</p>
     </div>
   </footer>
 </template>
