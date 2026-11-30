@@ -15,7 +15,7 @@ import ProductCard from '~/components/product/ProductCard.vue'
         <p class="mx-auto mt-2 font-ui text-sm text-brand">Katalog contoh — harga & foto akan dikonfirmasi ke penjual.</p>
       </div>
 
-      <div class="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-3" data-reveal>
+      <div class="mt-12 grid grid-cols-2 gap-4 sm:gap-7 lg:grid-cols-3" data-reveal>
         <ProductCard v-for="product in products" :key="product.id" :product="product" />
       </div>
     </div>
