@@ -1,6 +1,6 @@
 import { formatPrice } from '~/data/products'
 
-const WHATSAPP_NUMBER = '6281398431964'
+const WHATSAPP_NUMBER = '6285892174079'
 
 const createWhatsAppUrl = (message: string): string =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`

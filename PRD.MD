@@ -15,7 +15,7 @@ content = r"""# Product Requirements Document (PRD)
 | Styling             | Tailwind CSS                            |
 | Integrasi pemesanan | WhatsApp Click-to-Chat                  |
 | Backend             | Tidak diperlukan untuk MVP              |
-| Nomor WhatsApp      | 081398431964                            |
+| Nomor WhatsApp      | 085892174079                            |
 
 ---
 
@@ -257,11 +257,11 @@ Jika jumlah produk bertambah, sediakan filter kategori. Untuk katalog kecil, fil
 
 Nomor WhatsApp yang diberikan:
 
-- Nomor tampilan: `081398431964`
-- Format internasional untuk URL WhatsApp: `6281398431964`
+- Nomor tampilan: `085892174079`
+- Format internasional untuk URL WhatsApp: `6285892174079`
 
 Gunakan URL Click-to-Chat dengan pola:
-`https://wa.me/6281398431964?text={encoded_message}`
+`https://wa.me/6285892174079?text={encoded_message}`
 
 Contoh pesan produk:
 
@@ -468,7 +468,7 @@ Buat composable agar logika pembuatan link WhatsApp tidak ditulis berulang kali.
 Contoh:
 
 ```ts
-const WHATSAPP_NUMBER = "6281398431964";
+const WHATSAPP_NUMBER = "6285892174079";
 
 export const useWhatsApp = () => {
   const createWhatsAppUrl = (message: string) => {
@@ -575,7 +575,7 @@ Website dianggap memenuhi MVP apabila:
 - [ ] Navbar mengarah ke section yang benar.
 - [ ] Seluruh produk menampilkan gambar, nama, deskripsi, dan harga.
 - [ ] Harga menggunakan format Rupiah.
-- [ ] Tombol setiap produk membuka nomor WhatsApp `6281398431964`.
+- [ ] Tombol setiap produk membuka nomor WhatsApp `6285892174079`.
 - [ ] Pesan WhatsApp menyebutkan nama produk yang dipilih.
 - [ ] CTA umum membuka WhatsApp dengan pesan umum.
 - [ ] Website responsif di mobile, tablet, dan desktop.
